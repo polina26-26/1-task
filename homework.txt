@@ -1,0 +1,13 @@
+Коммиты, которые есть в origin/demo, но отсутствуют в master:
+   - Merge branch 'buttons' into demo       1ebbb726 Andrew Khodzhakhanov
+   - Merge branch 'boots' into release      13e0611d Andrew Khodzhakhanov
+
+Коммиты, которые есть в master, но отсутствуют в origin/demo:
+   - Merge branch 'refs/heads/boots_buttons' into master         58e666d1 polina26-26
+   - Merge remote-tracking branch 'refs/remotes/origin/hat'     c834f266 polina26-26
+   - heat added         74fd4bbe Andrew Khodzhakhanov
+   - dots               7efb0be4 Andrew Khodzhakhanov
+   - boots              388be009 Andrew Khodzhakhanov
+   - Merge remote-tracking branch 'origin/buttons' into boots_buttons    38ce1ff1 polina26-26
+   - Merge remote-tracking branch 'origin/boots' into boots_buttons      41b16605 polina26-26
+   - fix readme       df455a79 Andrew Khodzhakhanov
