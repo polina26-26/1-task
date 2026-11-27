@@ -11,3 +11,5 @@
    - Merge remote-tracking branch 'origin/buttons' into boots_buttons    38ce1ff1 polina26-26
    - Merge remote-tracking branch 'origin/boots' into boots_buttons      41b16605 polina26-26
    - fix readme       df455a79 Andrew Khodzhakhanov
+
+Кол-во коммитов:
